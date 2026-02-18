@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="ParaBankProjectTest">
+    <classes>
+     
+      <class name="Test.RegistrationTest"/>
+      <class name="Test.LoginTest"/>
+      <class name="Test.ForgetInfoTest"/>
+      <class name="Test.AccountOverviewTest"/>
+      <class name="Test.AccountDetailsTest"/>
+      <class name="Test.LogoutTest"/>
+
+
+    </classes>
+  </test> <!-- ParaBankProjectTest -->
+</suite> <!-- Suite -->

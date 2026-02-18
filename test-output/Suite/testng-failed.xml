@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="ParaBankProjectTest(failed)">
+    <classes>
+      <class name="Test.ValidRegistrationTest">
+        <methods>
+          <include name="tearDown"/>
+          <include name="testValidUserRegistration"/>
+          <include name="setUpSuite"/>
+        </methods>
+      </class> <!-- Test.ValidRegistrationTest -->
+      <class name="Test.InvalidRegistrationTest">
+        <methods>
+          <include name="testInvalidUserRegistration"/>
+          <include name="tearDown"/>
+          <include name="setUpSuite"/>
+        </methods>
+      </class> <!-- Test.InvalidRegistrationTest -->
+    </classes>
+  </test> <!-- ParaBankProjectTest(failed) -->
+</suite> <!-- Failed suite [Suite] -->
